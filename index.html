@@ -55,6 +55,18 @@
       margin-top: 10px;
       max-width: 650px;
     }
+    .feature-note {
+      background: #eef5ff;
+      border: 1px solid rgba(26,51,83,.12);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-top: 22px;
+      font-size: 15px;
+      color: var(--navy);
+      line-height: 1.65;
+      max-width: 920px;
+    }
+    .feature-note strong { color: var(--red); }
     .btn-primary {
       display: inline-block;
       background: var(--red);
@@ -110,9 +122,24 @@
       padding: 12px 20px;
       max-width: 1100px;
       margin: 0 auto;
+      gap: 12px;
+      flex-wrap: wrap;
     }
     .logo img { height: 42px; display: block; }
+    .nav-actions {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
     .nav-cta { font-size: 14px; }
+    .nav-actions .btn-outline {
+      white-space: nowrap;
+    }
+    .nav-actions .btn-primary {
+      min-width: 140px;
+    }
 
     /* ── Hero ── */
     .hero {
@@ -499,6 +526,29 @@
       box-shadow: 0 0 0 3px rgba(26,51,83,.1);
       background: #fff;
     }
+    .form-group.form-checkbox label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+    .form-group.form-checkbox input[type="checkbox"] {
+      margin-top: 4px;
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      accent-color: var(--red);
+    }
+    .form-group.form-checkbox a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .form-group.form-checkbox label span {
+      line-height: 1.4;
+    }
 
     .modal-submit {
       width: 100%;
@@ -524,8 +574,38 @@
     }
 
     @media (max-width: 480px) {
-      .modal { padding: 32px 22px 26px; }
+      .modal { padding: 32px 18px 26px; }
       .modal-title { font-size: 22px; }
+      .form-group.form-checkbox label {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .form-group.form-checkbox input[type="checkbox"] {
+        margin-top: 0;
+      }
+    }
+    @media (max-width: 640px) {
+      .nav-inner {
+        justify-content: space-between;
+      }
+      .nav-actions {
+        width: 100%;
+        justify-content: flex-end;
+      }
+      .nav-actions .btn-outline,
+      .nav-actions .btn-primary {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+      .nav-actions .btn-outline {
+        padding: 10px 12px;
+      }
+      .nav-actions .btn-primary {
+        text-align: center;
+      }
+      .nav-actions {
+        gap: 10px;
+      }
     }
   </style>
 </head>
@@ -542,7 +622,10 @@
     <div class="logo">
       <img src="logo.png" alt="IASment – Rise with Right Mentor" />
     </div>
-    <a href="#enroll" class="btn-primary nav-cta">Enroll Now &#8594;</a>
+    <div class="nav-actions">
+      <a href="https://docs.google.com/spreadsheets/d/1cGEyyxkIjrR1QS-K9ICHCeVDDfW8CH3V58f7hUKgWio/edit?usp=sharing" target="_blank" class="btn-outline" style="font-size: 12px; padding: 8px 12px;">Course Schedule</a>
+      <a href="#enroll" class="btn-primary nav-cta">Enroll Now &#8594;</a>
+    </div>
   </div>
 </nav>
 
@@ -554,7 +637,7 @@
         <span class="badge">Quick Final Revision Crash Course 2026</span>
       </div>
       <h1>30 Days – <span class="accent">Prelims</span><br>Final Battle</h1>
-      <p class="hero-sub">GS &nbsp;+&nbsp; CSAT &nbsp;+&nbsp; Current Affairs</p>
+      <p class="hero-sub">GS &nbsp;+&nbsp; CSAT &nbsp;+&nbsp; Current Affairs (Past 1.5 Years Relevant Coverage)</p>
 
       <div class="hero-pills">
         <span class="pill">240+ Hours LIVE &amp; Recorded</span>
@@ -624,6 +707,9 @@
     <p class="badge">Course Features</p>
     <h2 class="section-title" style="margin-top:10px">Everything You Need to <span>Clear Prelims</span></h2>
     <p class="section-sub">A strategically designed crash course focused on making you clear the exam — not just finish the syllabus.</p>
+    <div class="feature-note">
+      <strong>One Single Course Includes Everything:</strong> GS, CSAT, Current Affairs (Past 1.5 Years Relevant Coverage), and Concise PDF Notes for Super Quick Revision. Notes cover GS and Current Affairs only, and can be revised in just 1-2 days.
+    </div>
 
     <div class="features-grid">
       <div class="feature-card">
@@ -655,6 +741,16 @@
         <div class="feature-icon red">🏆</div>
         <h3>Outcome-Oriented Approach</h3>
         <p>Our promise: prepare you to actually clear the exam — with pinpoint priorities and exam-day strategy.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon gold">📅</div>
+        <h3>Course Schedule</h3>
+        <p><a href="https://docs.google.com/spreadsheets/d/1cGEyyxkIjrR1QS-K9ICHCeVDDfW8CH3V58f7hUKgWio/edit?usp=sharing" target="_blank" style="color: var(--red); text-decoration: none; font-weight: 600;">View Detailed Schedule</a> — Plan your preparation with our day-wise breakdown.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon blue">📺</div>
+        <h3>YouTube Video</h3>
+        <p>Watch our latest recorded session from yesterday. [Video placeholder - will be embedded soon]</p>
       </div>
     </div>
   </div>
@@ -696,7 +792,7 @@
         </ul>
 
         <!-- Current Affairs inline -->
-        <h3 style="margin-top:24px">📰 Current Affairs</h3>
+        <h3 style="margin-top:24px">📰 Current Affairs (Past 1.5 Years Relevant Coverage)</h3>
         <ul>
           <li>Latest National &amp; International Events</li>
           <li>Union Budget &amp; Economic Developments</li>
@@ -810,7 +906,7 @@
 <section class="section">
   <div class="container">
     <p class="badge">Why IASment</p>
-    <h2 class="section-title" style="margin-top:10px">Why Structured Beats <span>Self-Study</span> in the Final Lap</h2>
+    <h2 class="section-title" style="margin-top:10px">Why Structured Revision Beats <span>Self-Study</span> in the Final Lap</h2>
     <p class="section-sub">The evidence is clear — students enrolled in a structured crash course are more likely to pass Prelims.</p>
 
     <div class="why-grid">
@@ -837,7 +933,7 @@
       <div class="why-card">
         <div class="why-num">05</div>
         <h4>Economical &amp; High-Value</h4>
-        <p>For 240+ hours of intensive GS, CSAT &amp; Current Affairs coverage plus concise PDF notes — ₹2999 is a fraction of typical course costs.</p>
+        <p>For 240+ hours of intensive GS, CSAT &amp; Current Affairs (Past 1.5 Years Relevant Coverage) coverage plus concise PDF notes — ₹2999 is a fraction of typical course costs.</p>
       </div>
       <div class="why-card">
         <div class="why-num">06</div>
@@ -854,6 +950,7 @@
     <h2>Your Final 30 Days — Make Them Count</h2>
     <p>Don't leave the biggest exam of your life to chance. Join thousands of aspirants who chose the smarter path.</p>
     <a href="#enroll" class="btn-white">Enroll Now — &#8377;2999 + GST</a>
+    <p style="margin-top: 12px;"><a href="https://docs.google.com/spreadsheets/d/1cGEyyxkIjrR1QS-K9ICHCeVDDfW8CH3V58f7hUKgWio/edit?usp=sharing" target="_blank" style="color: #fff; text-decoration: underline;">View Course Schedule</a></p>
     <p class="validity">Course starts April 20, 2026 &nbsp;·&nbsp; Valid till May 24, 2026 &nbsp;·&nbsp; Online Mode Only</p>
   </div>
 </section>
@@ -862,7 +959,7 @@
 <footer>
   <img src="logo.png" alt="IASment" />
   <p>IASment – Rise with Right Mentor</p>
-  <p style="margin-top:6px">30 Days Prelims Final Battle Crash Course 2026 &nbsp;|&nbsp; GS + CSAT + Current Affairs</p>
+  <p style="margin-top:6px">30 Days Prelims Final Battle Crash Course 2026 &nbsp;|&nbsp; GS + CSAT + Current Affairs (Past 1.5 Years Relevant Coverage)</p>
 </footer>
 
 <!-- ═══════════════ ENROLL MODAL ═══════════════ -->
@@ -884,6 +981,13 @@
       <div class="form-group">
         <label for="f-phone">Mobile No.<span class="req">*</span></label>
         <input type="tel" id="f-phone" placeholder="Enter Your Phone No." required autocomplete="tel" maxlength="15" />
+      </div>
+
+      <div class="form-group form-checkbox">
+        <label for="f-terms">
+          <input type="checkbox" id="f-terms" required />
+          <span>I agree to the <a href="https://iasment.com/terms-conditions/" target="_blank">Terms and Conditions</a><span class="req">*</span></span>
+        </label>
       </div>
 
       <button type="submit" class="modal-submit">Get Enrollment Link</button>
@@ -932,9 +1036,10 @@
     const name  = document.getElementById('f-name').value.trim();
     const email = document.getElementById('f-email').value.trim();
     const phone = document.getElementById('f-phone').value.trim();
+    const terms = document.getElementById('f-terms').checked;
 
-    if (!name || !email || !phone) {
-      alert('Please fill in all required fields.');
+    if (!name || !email || !phone || !terms) {
+      alert('Please fill in all required fields and accept the Terms and Conditions.');
       return;
     }
     // TODO: replace with actual API call
